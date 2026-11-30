@@ -1,0 +1,23 @@
+# Local secrets / build inputs — never publish
+.emiroil_netback_pass
+profiles/_crypto_salt.txt
+*.pem
+*.key
+
+# Unencrypted extract/audit outputs (plaintext company figures)
+profiles/eot_dual_raw.json
+profiles/eot_digest.txt
+profiles/eot_digest_key.txt
+profiles/eot_extract_log.txt
+profiles/eot_oct_formulas.txt
+profiles/eot_pnhz_hdr.txt
+profiles/eot_sheet_scan.txt
+profiles/eot_*.txt
+profiles/*_raw.json
+profiles/_*.py
+profiles/_*.js
+profiles/_*.txt
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
